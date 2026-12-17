@@ -6,9 +6,9 @@
 
 window.INVITATION_CONFIG = {
   site: {
-    title: "Naja & Shahid Shameem — Wedding Invitation",
+    title: "Naja & Shahid Shameem | Wedding Invitation",
     description:
-      "You are warmly invited to the wedding of Naja KP and Shahid Shameem EK. Sunday, 3 January 2027, 10:00 AM, Sumangali Auditorium, Melattur.",
+      "Sunday, 3 January 2027 · 10:00 AM · Sumangali Auditorium, Melattur. You are lovingly invited.",
   },
 
   couple: {
