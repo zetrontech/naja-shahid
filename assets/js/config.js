@@ -52,7 +52,7 @@ window.INVITATION_CONFIG = {
   media: {
     introVideo: "./media/intro-placeholder.mp4",
     introPoster: "./media/intro-placeholder.webp",
-    music: "./media/music-placeholder.mp3",
+    music: "./media/nasheed.mp3",
     gallery: [
       {
         src: "./media/gallery/couple.webp",
